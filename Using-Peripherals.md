@@ -7,7 +7,7 @@ doing so yourself should not be too much work - as described further down.
 
 ## Important
 The lifecycle of peripherals is not (yet) manged by the emulator.
-Should that be relevant to your tests, please manage them yourself with the help of the __OnAction__ events currently provied in [Blocks](Adding-Blocks-to-the-Environment.md) and [Items](How-to-modify-the-inventory)
+Should that be relevant to your tests, please manage them yourself with the help of the __OnAction__ events currently provied in [Blocks](https://github.com/mc-cc-scripts/turtleEmulator-lib/wiki/Adding-Blocks-to-the-Environment) and [Items](https://github.com/mc-cc-scripts/turtleEmulator-lib/wiki/How-to-modify-the-inventory)
 
 ## Using existing peripherals
 

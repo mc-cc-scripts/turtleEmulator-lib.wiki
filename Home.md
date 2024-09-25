@@ -41,6 +41,6 @@ git submodule update --init --remote --recursive
 
 ----
 If you want further instructions about specific topics, follow these Docs:
-1. [Add items to the inventory](Adding-Blocks-to-the-Environment.md)
-2. [Create blocks within the world](How-to-modify-the-inventory.md)
-3. [Peripherals](Using-Peripherals.md)
+1. [Add items to the inventory](https://github.com/mc-cc-scripts/turtleEmulator-lib/wiki/How-to-modify-the-inventory)
+2. [Create blocks within the world](https://github.com/mc-cc-scripts/turtleEmulator-lib/wiki/Adding-Blocks-to-the-Environment)
+3. [Peripherals](https://github.com/mc-cc-scripts/turtleEmulator-lib/wiki/Using-Peripherals)
