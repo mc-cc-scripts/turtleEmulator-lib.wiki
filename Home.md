@@ -16,17 +16,18 @@ git submodule update --init --remote --recursive
 
 #### Setup
 
-```lua
-require("<PathToccPackage>/ccPackage")
-local turtleEmulator = require("turtleEmulator")
-_G.turtle = turtleEmulator:createTurtle()
-```
 
 
 1. The TurtleEmulator needs to create a **turtle**, which will need to be used in globals.
     
     That will allow your normal scripts to run normally, - using the emulator-turtle
     The turtle will start at **position (0,0,0) facing the x direction**
+    ```lua
+    require("<PathToccPackage>/ccPackage")
+    local turtleEmulator = require("turtleEmulator")
+    _G.turtle = turtleEmulator:createTurtle()
+    ```
+
 
 2. That was it. Your minimalistic setup is done.
 
