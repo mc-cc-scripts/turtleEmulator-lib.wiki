@@ -33,6 +33,6 @@ _G.turtle = turtleEmulator:createTurtle()
 
 ----
 If you want further instructions about specific topics, follow these Docs:
-1. [Add items to the inventory](INVENTORY.md)
-2. [Create blocks within the world](BLOCKS.md)
-3. [Peripherals](PERIPHERALS.md)
+1. [Add items to the inventory](Adding-Blocks-to-the-Environment.md)
+2. [Create blocks within the world](How-to-modify-the-inventory.md)
+3. [Peripherals](Using-Peripherals.md)

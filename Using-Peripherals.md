@@ -7,7 +7,7 @@ doing so yourself should not be too much work - as described further down.
 
 ## Important
 The lifecycle of peripherals is not (yet) manged by the emulator.
-Should that be relevant to your tests, please manage them yourself with the help of the __OnAction__ events currently provied in [Blocks](BLOCKS.md) and [Items](INVENTORY)
+Should that be relevant to your tests, please manage them yourself with the help of the __OnAction__ events currently provied in [Blocks](Adding-Blocks-to-the-Environment.md) and [Items](How-to-modify-the-inventory)
 
 ## Using existing peripherals
 
@@ -39,7 +39,7 @@ Using **GeoScanner** as an example for equipable-Peripherals:
 ```lua
 -- setup in your testing-env
 local turtleEmulator = require("turtleEmulator")
-local chestInventory = require("chestInventory") -- the peripheral-Class
+local scanner = require("geoScanner") -- the peripheral-Class
 
 
 _G.turtle = turtleEmulator:createTurtle() -- create the turtle and set it as global
