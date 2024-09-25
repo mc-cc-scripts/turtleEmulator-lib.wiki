@@ -5,11 +5,11 @@ This is exclusively useful for testing.
 
 ### HOW TO USE
 
-1. **Clone** this Repository (and its submodules) within yours as a submodule
+1. **Clone** this Repository (and its submodules) within yours - as a submodule
 2. **require** the ccPackage.lua of this repository
 
 ```bash
-git clone https://github.com/mc-cc-scripts/turtleEmulator-lib.git
+git submodule add https://github.com/mc-cc-scripts/turtleEmulator-lib.git
 git pull --recurse-submodules
 git submodule update --init --remote --recursive
 ```
