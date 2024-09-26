@@ -48,8 +48,11 @@ _G.peripheral = turtle.getPeripheralModule() -- get the peripheral and set it as
 -- create the item, make it a peripheral of type <GeoScanner>
 turtle.addItemToInventory({ name = "advancedperipherals:geoscanner", count = 1, maxcount = 1, equipable = true}, 1)
 turtleEmulator:addPeripheralToItem(turtle.inventory[1], geoScanner, turtle)
+
 -- mock the result
 scanner.scanResult = { { name = "minecraft:stone", count = 64, tags = {} } }
+-- alternative: Scan the emulated world:
+scanner.scanEmulator = true
 
 -- in the script you want to test
 turtle.equipLeft()
